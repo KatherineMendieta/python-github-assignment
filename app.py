@@ -5,10 +5,14 @@ goal= input("What is your total savings goal in dollars")
 current= input("How much have you already saved?")
 monthly= input("How much do you plan to save each month?")
 
-#Convert the input into numbers
-goal= float(goal)
-current= float(current)
-monthly= float(monthly)
+#Convert the input into numbers with basic error handling
+try:
+    goal= float(goal)
+    current= float(current)
+    monthly= float(monthly)
+except ValueError:
+    print("Please eneter valid numbers using digits only (example: 1500 or 1500.50).")
+    exit()
 
 #Perform calculations
 remaining= goal - current
