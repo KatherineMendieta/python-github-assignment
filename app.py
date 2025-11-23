@@ -1,1 +1,1 @@
-print("Hello from my first file!")
+print("Welcome to the Savings Goal Tracker!")
